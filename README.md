@@ -22,11 +22,8 @@ https://nafis-ece.github.io/NAFIS-ECE-PROMPT-WAR/
 
 <div align="center">
 
-### 🔴 [**Open the Live Demo →**](https://YOUR-USERNAME.github.io/YOUR-REPO/)
-
-</div>
-
----
+### 🔴 [**Open the Live Demo →**]
+https://nafis-ece.github.io/NAFIS-ECE-PROMPT-WAR/
 
 ## 📌 Overview
 
